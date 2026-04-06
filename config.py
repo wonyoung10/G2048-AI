@@ -1,0 +1,4 @@
+# 상수 모와두는 곳
+BOARD_SIZE = 4
+START_TILES = 2
+DIRECTIONS = ("UP","DOWN","LEFT","RIGHT")
